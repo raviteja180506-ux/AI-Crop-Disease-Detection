@@ -1,0 +1,22 @@
+{
+    "rice_Bacterial_Leaf_Blight": 0,
+    "rice_Brown_Spot": 1,
+    "rice_Healthy_Rice_Leaf": 2,
+    "rice_Leaf_Blast": 3,
+    "rice_Leaf_Scald": 4,
+    "rice_Sheath_Blight": 5,
+    "sugarcane_Banded_Chlorosis": 6,
+    "sugarcane_BrownRust": 7,
+    "sugarcane_Brown_Spot": 8,
+    "sugarcane_Dried": 9,
+    "sugarcane_Grassy_shoot": 10,
+    "sugarcane_Healthy": 11,
+    "sugarcane_Pokkah_Boeng": 12,
+    "sugarcane_Sett_Rot": 13,
+    "sugarcane_Smut": 14,
+    "sugarcane_Viral_Disease": 15,
+    "sugarcane_Yellow_Leaf": 16,
+    "wheat_Brown_Rust": 17,
+    "wheat_Healthy": 18,
+    "wheat_Yellow_Rust": 19
+}

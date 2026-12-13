@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+_quarantine/
+.ipynb_checkpoints/
